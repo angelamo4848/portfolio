@@ -1,0 +1,28 @@
+project:
+  type: website
+  resources:
+    - "Downloads/resume.pdf"
+website:
+  title: "Angela's Portfolio"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - projects.qmd
+      - resume.qmd
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/angela-mo-7772ba241/
+      - icon: envelope
+        href: mailto:angelamo4848@gmail.com
+  page-footer: "Angela Mo · Los Angeles, California"
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    code-fold: true
+    code-tools: true
+
+editor: visual
+

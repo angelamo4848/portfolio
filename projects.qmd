@@ -1,0 +1,15 @@
+---
+title: "Projects"
+---
+
+## SoundScout — Music Artist Recommender
+
+Collaborated with DataRes to develop a music recommendation framework. Used TF-IDF features, K-means clustering and Truncated SVD to quantify relationships among artists and visualize latent genre structures.
+
+## Credit Card Rewards Optimizer
+
+Collaborated on a recommendation system using rewards data from over 130 credit cards across five spending categories. Standardized unstructured rewards information, developed an optimization backend, and built an interactive interface for personalized reward estimates. The project improved projected returns by up to 40% under its modeled rules.
+
+## Hot Wheels Garage
+
+Designed and deployed a full-stack Flask application for managing a customized Hot Wheels collection. Integrated data from an API with over 5,000 entries and implemented dynamic user uploads.

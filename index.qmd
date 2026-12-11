@@ -1,0 +1,33 @@
+---
+title: "Angela's Portfolio"
+---
+
+# Hi, I'm Angela.
+
+I'm a fourth-year undergrad at UCLA studying Applied Mathematics and Statistics & Data Science, with a Specialization in Computing. I enjoy turning complex data into practical insights through statistical modeling, machine learning, and mathematical optimization.
+
+[Explore my projects](projects.qmd){.btn .btn-primary} [View my résumé](resume.qmd){.btn .btn-outline-primary}
+
+[LinkedIn](https://www.linkedin.com/in/angela-mo-7772ba241/) · [Email](mailto:angelamo4848@gmail.com)
+
+## Education
+
+**University of California, Los Angeles**  
+B.S. in Applied Mathematics and Statistics & Data Science  
+Specialization in Computing
+
+
+## Selected work
+
+::: {.project-grid}
+::: {.project-card}
+### SoundScout
+Machine learning and artist similarity using TF-IDF, K-means and dimensionality reduction.
+:::
+::: {.project-card}
+### Credit Card Optimizer
+A data-driven rewards recommendation tool using mathematical optimization.
+:::
+:::
+
+[See all projects](projects.qmd)
