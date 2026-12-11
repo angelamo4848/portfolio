@@ -2,7 +2,7 @@
 title: "Angela's Portfolio"
 ---
 
-# Hi, I'm Angela.
+# Hi, I'm Angela Mo.
 
 I'm a fourth-year undergrad at UCLA studying Applied Mathematics and Statistics & Data Science, with a Specialization in Computing. I enjoy turning complex data into practical insights through statistical modeling, machine learning, and mathematical optimization.
 
